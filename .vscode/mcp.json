@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "johal": {
+      "type": "http",
+      "url": "https://johalinsurancebrokers.com/mcp"
+    }
+  }
+}

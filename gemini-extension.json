@@ -1,0 +1,9 @@
+{
+  "name": "johal-insurance",
+  "version": "1.0.0",
+  "mcpServers": {
+    "johal": {
+      "httpUrl": "https://johalinsurancebrokers.com/mcp"
+    }
+  }
+}

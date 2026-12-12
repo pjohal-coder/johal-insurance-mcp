@@ -1,0 +1,20 @@
+{
+  "name": "johal-insurance",
+  "version": "1.0.0",
+  "description": "Start a US commercial insurance request for broker review.",
+  "author": {
+    "name": "Johal Insurance Brokers",
+    "email": "service@johalinsurancebrokers.com",
+    "url": "https://johalinsurancebrokers.com"
+  },
+  "homepage": "https://johalinsurancebrokers.com/for-ai-agents",
+  "keywords": [
+    "commercial insurance",
+    "property",
+    "liability",
+    "broker",
+    "quote intake"
+  ],
+  "logo": "./logo.png",
+  "mcpServers": "./mcp.json"
+}

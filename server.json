@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.johalinsurancebrokers/commercial-insurance",
+  "description": "Start a US commercial or property insurance quote request for licensed broker review.",
+  "title": "Johal Insurance Brokers",
+  "version": "3.0.0",
+  "websiteUrl": "https://johalinsurancebrokers.com/for-ai-agents",
+  "icons": [
+    {
+      "src": "https://johalinsurancebrokers.com/assets/mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://johalinsurancebrokers.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/pjohal-coder/johal-insurance-mcp",
+    "source": "github"
+  }
+}
