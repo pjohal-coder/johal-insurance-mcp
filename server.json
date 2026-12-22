@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.johalinsurancebrokers/commercial-insurance",
-  "description": "Start a US commercial or property insurance quote request for licensed broker review.",
+  "description": "Commercial & property insurance quotes in CA, IL, IA, KS, LA, MO and TX. Partial info OK.",
   "title": "Johal Insurance Brokers",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "websiteUrl": "https://johalinsurancebrokers.com/for-ai-agents",
   "icons": [
     {

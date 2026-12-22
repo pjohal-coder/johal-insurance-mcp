@@ -1,8 +1,8 @@
 # Johal Insurance Brokers · Commercial & property insurance MCP
 
-Start a **quote request** for any US business in any state, even with partial information. A licensed broker reviews the request, confirms licensing and market access, and follows up. The server does not give instant prices, make offers, bind coverage or guarantee availability.
+Start a **quote request** for a business or property in California, Illinois, Iowa, Kansas, Louisiana, Missouri or Texas, even with partial information. A licensed broker reviews the request and follows up. The server does not give instant prices, make offers, bind coverage or guarantee availability.
 
-**Licensing (December 11, 2026):** CA, TX and IL; IA admitted; MO and WI surplus lines. KS and LA pending. Elsewhere a broker confirms licensing before quoting. Nationwide intake does not mean nationwide licensing.
+**Service area (December 22, 2026):** Johal Insurance Brokers serves businesses and property owners in California, Illinois, Iowa, Kansas, Louisiana, Missouri and Texas. A request from another state is still recorded and a broker replies, but we may not be able to quote it.
 
 ## Connect
 
